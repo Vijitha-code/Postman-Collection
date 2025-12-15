@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "//Postman-Collection/static/css/main.04e27874.css",
+    "main.js": "//Postman-Collection/static/js/main.c9e92d05.js",
+    "index.html": "//Postman-Collection/index.html",
+    "main.04e27874.css.map": "//Postman-Collection/static/css/main.04e27874.css.map",
+    "main.c9e92d05.js.map": "//Postman-Collection/static/js/main.c9e92d05.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.04e27874.css",
+    "static/js/main.c9e92d05.js"
+  ]
+}
